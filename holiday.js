@@ -57,13 +57,16 @@
         'Thank you to every owner and resident we get to work with <em>&#10052;</em> ' +
         'Wishing you a cozy season and a happy new year <em>&#10052;</em> ' +
         'May your pipes stay unfrozen and your rent arrive on time <em>&#10052;</em> ' +
-        '<a class="gh-link" href="/freeze-proof-rental-georgia/">Freeze-proof your rental &rarr;</a> <em>&#127876;</em>' +
+        '<a class="gh-link" href="https://blog.georgiarentalgroup.com/freeze-proof-rental-georgia/">Freeze-proof your rental &rarr;</a> <em>&#127876;</em>' +
       '</span></div>' +
     '<button class="gh-x" type="button" aria-label="Close holiday banner">&times;</button>';
 
   function place() {
-    var header = document.querySelector('header');
-    if (header && header.parentNode) header.parentNode.insertBefore(box, header.nextSibling);
+    var isBuildium = /managebuilding\.com$/i.test(location.hostname);
+    if (isBuildium && !/^\/resident\/public/i.test(location.pathname)) return;
+    var anchor = isBuildium ? (document.getElementById('main-nav-mobile-more-menu') || document.getElementById('navbar-main') || document.querySelector('header'))
+                            : document.querySelector('header');
+    if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(box, anchor.nextSibling);
     else document.body.insertBefore(box, document.body.firstChild);
     box.querySelector('.gh-x').addEventListener('click', function () {
       box.remove();

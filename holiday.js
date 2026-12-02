@@ -55,7 +55,7 @@
           '</div>' +
     '<div class="gh-ticker"><span class="gh-track">' +
         'Thank you to every owner and resident we get to work with <em>&#10052;</em> ' +
-        'Wishing you a cozy season and a happy new year <em>&#10052;</em> ' +
+        'Wishing you a holly jolly Christmas from our family to yours <em>&#10052;</em> ' +
         'May your pipes stay unfrozen and your rent arrive on time <em>&#10052;</em> ' +
         '<a class="gh-link" href="https://blog.georgiarentalgroup.com/freeze-proof-rental-georgia/">Freeze-proof your rental &rarr;</a> <em>&#127876;</em>' +
       '</span></div>' +

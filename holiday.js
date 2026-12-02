@@ -50,7 +50,7 @@
     '<div class="gh-lights" aria-hidden="true">' + lights + '</div>' +
     '<div class="gh-snow" aria-hidden="true">' + snow + '</div>' +
     '<div class="gh-in">' +
-      '<h2>&#127876; Happy Holidays <span>from Georgia Rental Group</span></h2>' +
+      '<h2>&#127876; Happy Holidays <span>from Georgia <span style="white-space:nowrap">Rental Group</span></span></h2>' +
           '</div>' +
     '<div class="gh-ticker"><span class="gh-track">' +
         'Thank you to every owner and resident we get to work with <em>&#10052;</em> ' +

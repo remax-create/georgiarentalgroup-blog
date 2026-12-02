@@ -7,7 +7,7 @@
   try { if (sessionStorage.getItem('grgHolidayClosed') === '1') return; } catch (e) {}
 
   var css = '' +
-    '.grg-holiday{position:relative;overflow:hidden;background:linear-gradient(135deg,#0d2847 0%,#006298 100%);color:#fff;font-family:Montserrat,Inter,system-ui,sans-serif;text-align:center;border-bottom:4px solid #ff993b}' +
+    '.grg-holiday{position:relative;overflow:hidden;clear:both;float:none;display:block;width:100%;box-sizing:border-box;background:linear-gradient(135deg,#0d2847 0%,#006298 100%);color:#fff;font-family:Montserrat,Inter,system-ui,sans-serif;text-align:center;border-bottom:4px solid #ff993b}' +
     '.grg-holiday .gh-in{position:relative;z-index:2;max-width:1100px;margin:0 auto;padding:22px 52px 0}' +
     '.grg-holiday .gh-lights{position:absolute;top:0;left:0;right:0;height:14px;z-index:2;display:flex;justify-content:space-around}' +
     '.grg-holiday .gh-lights i{width:10px;height:14px;border-radius:0 0 50% 50%;display:block;animation:ghBlink 1.6s infinite}' +

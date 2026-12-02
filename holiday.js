@@ -14,8 +14,9 @@
     '.grg-holiday .gh-lights i:nth-child(4n+1){background:#ff993b}.grg-holiday .gh-lights i:nth-child(4n+2){background:#e63946;animation-delay:.4s}' +
     '.grg-holiday .gh-lights i:nth-child(4n+3){background:#7bd389;animation-delay:.8s}.grg-holiday .gh-lights i:nth-child(4n){background:#ffd166;animation-delay:1.2s}' +
     '@keyframes ghBlink{0%,100%{opacity:1;box-shadow:0 0 8px currentColor}50%{opacity:.35;box-shadow:none}}' +
-    '.grg-holiday h2{margin:6px 0 4px;color:#fff;font:800 clamp(24px,4vw,38px)/1.15 Montserrat,sans-serif;letter-spacing:.02em}' +
-    '.grg-holiday h2 span{color:#ff993b}' +
+    '.grg-holiday h2{margin:6px 0 4px;color:#fff;font:800 clamp(22px,3.4vw,34px)/1.15 Montserrat,sans-serif;letter-spacing:.02em}' +
+    '.grg-holiday h2{display:flex;align-items:center;justify-content:center;gap:14px}' +
+    '.grg-holiday h2 .gh-o{color:#ff993b}.grg-holiday .gh-tree{font-style:normal;flex:0 0 auto;font-size:1.1em}' +
     '.grg-holiday p{margin:0 auto;max-width:720px;font:500 clamp(14px,1.8vw,17px)/1.5 Inter,system-ui,sans-serif;color:#e6f0f7}' +
     '.grg-holiday .gh-ticker{overflow:hidden;white-space:nowrap;margin:12px 0 0;padding:9px 0;position:relative;z-index:2;background:rgba(0,0,0,.22);border-top:1px solid rgba(255,255,255,.15)}' +
     '.grg-holiday .gh-track{display:inline-block;padding-left:100%;animation:ghScroll 32s linear infinite;font:600 clamp(14px,1.8vw,17px)/1.4 Inter,system-ui,sans-serif;color:#e6f0f7}' +
@@ -50,7 +51,7 @@
     '<div class="gh-lights" aria-hidden="true">' + lights + '</div>' +
     '<div class="gh-snow" aria-hidden="true">' + snow + '</div>' +
     '<div class="gh-in">' +
-      '<h2>&#127876; Happy Holidays <span>from Georgia <span style="white-space:nowrap">Rental Group</span></span></h2>' +
+      '<h2><i class="gh-tree" aria-hidden="true">&#127876;</i><span class="gh-t">Happy Holidays <span class="gh-o">from Georgia <span style="white-space:nowrap">Rental Group</span></span></span><i class="gh-tree" aria-hidden="true">&#127876;</i></h2>' +
           '</div>' +
     '<div class="gh-ticker"><span class="gh-track">' +
         'Thank you to every owner and resident we get to work with <em>&#10052;</em> ' +

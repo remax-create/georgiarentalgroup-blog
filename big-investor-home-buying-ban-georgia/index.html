@@ -1,0 +1,170 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><style>
+:root { --navy: #0d2847; --blue: #006298; --orange: #ff993b; --ink: #1f2d3d; --muted: #5b6b7c; --bg: #f5f7fa; --line: #e3e9f0; }
+* { box-sizing: border-box; }
+html { text-size-adjust: 100%; }
+body { margin: 0px; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.65; font-size: 17px; }
+a { color: var(--blue); }
+.bar { background: var(--navy); color: #fff; font-size: 14px; }
+.bar .in { max-width: 1100px; margin: 0px auto; padding: 8px 16px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: center; }
+.bar a { color: #fff; text-decoration: none; font-weight: 600; }
+.bar .call { background: var(--orange); padding: 5px 14px; border-radius: 999px; }
+header { background: #fff; border-bottom: 1px solid var(--line); }
+header .in { max-width: 1100px; margin: 0px auto; padding: 12px 16px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+header img { height: 58px; display: block; }
+nav { display: flex; gap: 4px; flex-wrap: wrap; }
+nav a { font: 700 14px Montserrat, sans-serif; letter-spacing: 0.04em; text-transform: uppercase; color: var(--navy); text-decoration: none; padding: 8px 10px; border-radius: 8px; }
+nav a.on { background: #fff4e8; color: #c96a12; }
+.wrap { max-width: 1100px; margin: 0px auto; padding: 0px 16px; }
+.eyebrow { font: 800 13px Montserrat, sans-serif; letter-spacing: 0.12em; text-transform: uppercase; color: var(--orange); }
+h1, h2, h3 { font-family: Montserrat, sans-serif; color: var(--navy); line-height: 1.2; }
+.meta { font-size: 14px; color: var(--muted); }
+article { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 40px clamp(18px, 5vw, 56px); margin: 24px auto 30px; max-width: 820px; }
+article h1 { font-size: clamp(28px, 4.5vw, 40px); margin: 8px 0px; font-weight: 900; }
+article h2 { font-size: 23px; margin: 34px 0px 8px; }
+article li { margin: 6px 0px; }
+.box { background: #fff8f0; border-left: 5px solid var(--orange); border-radius: 12px; padding: 16px 22px; margin: 22px 0px; }
+.box p { margin: 6px 0px; }
+.byline { display: flex; align-items: center; gap: 12px; margin: 16px 0px 26px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+.byline b { display: block; color: var(--navy); }
+.cta { background: linear-gradient(135deg, #ff993b, #f07f16); color: #fff; border-radius: 18px; padding: 26px 28px; margin: 34px 0px 6px; }
+.cta h2 { color: #fff; margin: 0px 0px 6px; }
+.cta p { margin: 0px 0px 16px; }
+.btn { display: inline-block; font: 800 15px Montserrat, sans-serif; text-decoration: none; padding: 12px 22px; border-radius: 12px; margin: 4px 8px 4px 0px; }
+.btn.w { background: #fff; color: var(--navy); }
+.btn.g { border: 2px solid rgba(255,255,255,0.7); color: #fff; }
+.back { display: inline-block; margin-top: 22px; font-weight: 700; text-decoration: none; }
+footer { background: var(--navy); color: #cfe0ee; margin-top: 30px; }
+footer .in { max-width: 1100px; margin: 0px auto; padding: 34px 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; font-size: 15px; }
+footer b { display: block; font: 800 13px Montserrat, sans-serif; letter-spacing: 0.1em; text-transform: uppercase; color: var(--orange); margin-bottom: 8px; }
+footer a { color: #fff; text-decoration: none; display: block; margin: 4px 0px; }
+.copy { text-align: center; font-size: 13px; color: #9fb4c8; padding: 0px 16px 24px; }
+.hero-img { width: 100%; height: auto; border-radius: 16px; display: block; margin: 6px 0px 4px; aspect-ratio: 16 / 9; object-fit: cover; }
+.chart { margin: 24px 0px; background: #f8fafc; border: 1px solid var(--line); border-radius: 14px; padding: 18px 18px 10px; }
+.chart figcaption { font: 800 16px Montserrat, sans-serif; color: var(--navy); margin-bottom: 10px; }
+.chart svg { width: 100%; height: auto; display: block; }
+.chart .lab { font: 600 14px Inter, sans-serif; fill: #1f2d3d; }
+.chart .val { font: 800 17px Montserrat, sans-serif; fill: #0d2847; }
+.faq h3 { font-size: 18px; margin: 18px 0px 4px; }
+.faq p { margin: 0px 0px 8px; }
+.author { display: flex; gap: 14px; align-items: center; background: #f3f6f9; border-radius: 14px; padding: 14px 16px; margin-top: 26px; }
+.author img { width: 64px; height: 64px; border-radius: 14px; object-fit: cover; border: 2px solid var(--orange); }
+.author p { margin: 2px 0px 0px; font-size: 15px; color: var(--muted); }
+@media (max-width: 600px) { header img { height: 46px; } nav a { padding: 6px 7px; font-size: 12.5px; } }
+.share { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 18px 0px 6px; }
+.share span { font: 800 13px Montserrat, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-right: 4px; }
+.share a, .share button { font: 700 14px Inter, sans-serif; border: 1px solid var(--line); background: #fff; color: var(--navy); padding: 8px 14px; border-radius: 999px; text-decoration: none; cursor: pointer; }
+.share a:hover, .share button:hover { border-color: var(--orange); color: #c96a12; }
+</style><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Big Investor Home-Buying Ban Starts Jan. 7: What It Means Here | Georgia Rental Group</title>
+<meta name="description" content="Starting January 7, 2027, companies that control 350 or more single-family homes generally cannot buy more. What the ROAD to Housing Act means for rental owners in Canton, Cherokee County and Metro Atlanta.">
+<link rel="canonical" href="https://blog.georgiarentalgroup.com/big-investor-home-buying-ban-georgia/">
+<meta property="og:title" content="Big Investor Home-Buying Ban Starts Jan. 7: What It Means Here | Georgia Rental Group"><meta property="og:description" content="Starting January 7, 2027, companies that control 350 or more single-family homes generally cannot buy more. What the ROAD to Housing Act means for rental owners in Canton, Cherokee County and Metro Atlanta."><meta property="og:url" content="https://blog.georgiarentalgroup.com/big-investor-home-buying-ban-georgia/"><meta property="og:type" content="website"><meta property="og:image" content="https://blog.georgiarentalgroup.com/img/investor-ban.jpg">
+<meta property="og:image:secure_url" content="https://blog.georgiarentalgroup.com/img/investor-ban.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="Big investor home-buying ban starts January 7, with Sandra Watkins of Georgia Rental Group">
+<meta name="twitter:image" content="https://blog.georgiarentalgroup.com/img/investor-ban.jpg"><meta name="twitter:card" content="summary_large_image"><meta property="og:site_name" content="Georgia Rental Group">
+<link rel="alternate" type="application/rss+xml" title="Georgia Rental Group Blog" href="https://blog.georgiarentalgroup.com/feed.xml"><link rel="icon" href="https://blog.georgiarentalgroup.com/logo.svg"><link rel="preconnect" href="https://fonts.googleapis.com/"><link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Big Investor Home-Buying Ban Starts Jan. 7: What It Means Here", "description": "Starting January 7, 2027, companies that control 350 or more single-family homes generally cannot buy more. What the ROAD to Housing Act means for rental owners in Canton, Cherokee County and Metro Atlanta.", "image": "https://blog.georgiarentalgroup.com/img/investor-ban.jpg", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "author": {"@type": "Person", "name": "Sandra Watkins", "jobTitle": "Broker/Owner"}, "publisher": {"@type": "Organization", "name": "Georgia Rental Group", "logo": {"@type": "ImageObject", "url": "https://blog.georgiarentalgroup.com/logo.png"}}, "mainEntityOfPage": "https://blog.georgiarentalgroup.com/big-investor-home-buying-ban-georgia/"}</script>
+<script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"7e4922e6150e6b35f8cdf974e4d48cec"})});</script></head><body>
+<div class="bar"><div class="in"><span>Broker-owned property management in Canton, GA since 1998</span><span style="display:inline-flex;gap:8px;flex-wrap:wrap"><a class="call" href="sms:+17703243680">Click to Text</a><a class="call" href="tel:+17703243680">Click to Call</a></span></div></div>
+<header><div class="in"><a href="https://georgiarentalgroup2.managebuilding.com/Resident/public/home"><img src="https://blog.georgiarentalgroup.com/logo.png" alt="Georgia Rental Group" width="513" height="140" style="width:auto"></a><nav><a href="https://georgiarentalgroup2.managebuilding.com/Resident/public/home">Home</a><a href="https://u10777.rently.com/propertiesSearch2" target="_blank" rel="noopener">Rentals</a><a href="https://georgiarentalgroup2.managebuilding.com/Resident/public/custom/22">Owners</a><a href="https://georgiarentalgroup2.managebuilding.com/Resident/public/custom/20">About</a><a href="https://blog.georgiarentalgroup.com/" class="on">Blog</a><a href="/videos/">Video Q&amp;A</a><a href="/rental-tours/">Rental Tours</a><a href="https://georgiarentalgroup2.managebuilding.com/Resident/public/contact">Contact</a></nav></div></header>
+<main class="wrap"><article>
+<span class="eyebrow">Georgia Rental Group Blog</span>
+<h1>Big Investor Home-Buying Ban Starts Jan. 7: What It Means Here</h1>
+<div class="byline">
+<div>
+<b>Sandra Watkins, Broker/Owner</b>
+<span class="meta">December 8, 2026</span>
+</div>
+</div>
+<img class="hero-img" src="https://blog.georgiarentalgroup.com/img/investor-ban.jpg" alt="Big investor home-buying ban starts January 7, with Sandra Watkins of Georgia Rental Group" width="1600" height="900">
+<div class="share" aria-label="Share this post"><span>Share</span>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https://blog.georgiarentalgroup.com/big-investor-home-buying-ban-georgia/" target="_blank" rel="noopener">Facebook</a>
+<a href="https://www.linkedin.com/sharing/share-offsite/?url=https://blog.georgiarentalgroup.com/big-investor-home-buying-ban-georgia/" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://twitter.com/intent/tweet?url=https://blog.georgiarentalgroup.com/big-investor-home-buying-ban-georgia/&amp;text=Big%20investor%20home-buying%20ban%20starts%20Jan.%207" target="_blank" rel="noopener">X</a>
+<a href="mailto:?subject=Big%20investor%20home-buying%20ban%20starts%20Jan.%207&amp;body=https://blog.georgiarentalgroup.com/big-investor-home-buying-ban-georgia/">Email</a>
+<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href);this.textContent='Copied'">Copy link</button>
+</div>
+<p>If you own a rental or two in Cherokee County, you have probably seen the headlines: Washington is banning Wall Street from buying houses. Your phone may have lit up with a friend asking, "Does that mean me?" Short answer: almost certainly not. Longer answer: it may actually work in your favor. Here is what the new law says, who it covers and what it could mean around here.</p>
+<div class="box"><p><b>The short version:</b> Starting January 7, 2027, companies that control 350 or more single-family homes generally cannot buy more, unless the purchase fits one of the law's exceptions. If you own fewer than 350 homes, this rule does not stop you from buying your next rental.</p></div>
+
+<h2>What the law actually says</h2>
+<p>The rule comes from Section 1001 of the 21st Century ROAD to Housing Act, which became law on July 11, 2026. It applies to what the law calls a "large institutional investor": a for-profit company in the business of owning, renting or managing single-family homes that has investment control over at least 350 of them, counting homes it controls through partners and affiliates. Starting January 7, 2027, those companies generally cannot buy a single-family home, or sign a contract to buy one, unless the purchase is an "excepted purchase."</p>
+<p><img src="/img/investor-ban-law.jpg" alt="Judge's gavel resting on a stack of law books" loading="lazy" width="1600" height="900"></p>
+
+<h2>The exceptions big investors can still use</h2>
+<p>The law is not a total wall. Large investors can still buy in a few situations, and the details matter:</p>
+<ul>
+<li><b>Build-to-rent:</b> buying newly built homes through a qualifying build-to-rent program.</li>
+<li><b>Renovate-to-rent:</b> buying homes that need substantial rehab through a qualifying program.</li>
+<li><b>Homeownership programs:</b> certain programs that help renters become buyers.</li>
+<li><b>Investor to investor:</b> buying a home from another large investor if that seller owned it on July 11, 2026, or bought it in compliance with the law.</li>
+</ul>
+<p>Treasury proposed rules on October 22, 2026, to spell out how these exceptions work. The comment period closed November 23, and as of this writing the rules are still proposed, not final. So if you read a headline about a specific loophole, treat it as "maybe" until Treasury finishes the job.</p>
+
+<h2>Why Atlanta is ground zero</h2>
+<p>This law was written with markets like ours in mind. A 2026 report from the American Economic Liberties Project found that large institutional investors own about 72,000 single-family rental homes in metro Atlanta, more than double the next market, Phoenix. That is close to 30% of the region's single-family rental stock. In Paulding County, the same report put corporate ownership at 78% of single-family rentals.</p>
+<figure class="chart">
+<figcaption>Big investors in metro Atlanta, by the numbers</figcaption>
+<svg viewBox="0 0 680 130" role="img" aria-label="About 72,000 single-family rentals owned by big investors in metro Atlanta, about 30 percent of single-family rentals, 78 percent in Paulding County">
+<g font-family="Montserrat,Inter,Arial,sans-serif" text-anchor="middle">
+<rect x="10" y="10" width="205" height="110" rx="12" fill="#0d2847"/><text x="112" y="62" font-size="32" font-weight="800" fill="#fff">72,000</text><text x="112" y="92" font-size="13" fill="#cfe0ee">homes owned in metro Atlanta</text>
+<rect x="237" y="10" width="205" height="110" rx="12" fill="#006298"/><text x="339" y="62" font-size="32" font-weight="800" fill="#fff">~30%</text><text x="339" y="92" font-size="13" fill="#e6f1f8">of metro single-family rentals</text>
+<rect x="464" y="10" width="205" height="110" rx="12" fill="#ff993b"/><text x="566" y="62" font-size="32" font-weight="800" fill="#0d2847">78%</text><text x="566" y="92" font-size="13" fill="#0d2847">of rentals in Paulding County</text>
+</g></svg>
+</figure>
+<p>For buyers, those companies were tough competition: cash offers, quick closings, no inspection drama. For local owners, they were also the landlord down the street with 5,000 homes and a call center.</p>
+
+<h2>What it means if you own 1 to 20 rentals</h2>
+<p><img src="/img/investor-ban-small-owner.jpg" alt="Two-story single-family home with a two-car garage" loading="lazy" width="1600" height="900"></p>
+<p>Nothing changes about your right to buy, sell or rent your homes. A few things could shift around you over time:</p>
+<ul>
+<li><b>Less cash competition when you buy.</b> If the biggest players step back from resale houses, an owner looking for the next rental may face fewer all-cash offers on the same home.</li>
+<li><b>A different buyer pool when you sell.</b> If you plan to sell a rental to an investor, the very largest buyers may not be at the table unless an exception applies. Local investors and owner-occupants still are.</li>
+<li><b>Build-to-rent keeps growing.</b> New rental communities can still be built and sold to big investors, so expect more new rental homes competing with yours. Good management, fair pricing and a well-kept home matter more than ever.</li>
+</ul>
+
+<h2>What not to do yet</h2>
+<p>Do not sell, buy or reprice a rental because of a headline. The rules are still being finalized, nobody knows exactly how much the big players will pull back, and Metro Atlanta rents move on plenty of other things. If you are weighing a decision on one of your homes, let's look at your actual numbers first.</p>
+
+<div class="faq">
+<h2>Quick answers</h2>
+<h3>Does this law apply to me if I own a few rentals?</h3>
+<p>No. The ban applies to companies with investment control over 350 or more single-family homes.</p>
+<h3>When does it start?</h3>
+<p>January 7, 2027.</p>
+<h3>Does it force big investors to sell homes they already own?</h3>
+<p>No. It limits new purchases. It does not require them to sell what they own.</p>
+<h3>Are the rules final?</h3>
+<p>Not yet. Treasury proposed its rules on October 22, 2026, and final rules have not been issued as of this writing.</p>
+</div>
+
+<div class="cta"><h2>Wondering what this means for your rental?</h2><p>Call or text me at 770-324-3680 and we will talk through your home, your rent and your plans, with no pressure.</p><a class="btn w" href="tel:7703243680">Call 770-324-3680</a><a class="btn g" href="https://owners.georgiarentalgroup.com" target="_blank" rel="noopener">How we help owners</a></div>
+
+<div class="share" aria-label="Share this post"><span>Share</span>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https://blog.georgiarentalgroup.com/big-investor-home-buying-ban-georgia/" target="_blank" rel="noopener">Facebook</a>
+<a href="https://www.linkedin.com/sharing/share-offsite/?url=https://blog.georgiarentalgroup.com/big-investor-home-buying-ban-georgia/" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://twitter.com/intent/tweet?url=https://blog.georgiarentalgroup.com/big-investor-home-buying-ban-georgia/&amp;text=Big%20investor%20home-buying%20ban%20starts%20Jan.%207" target="_blank" rel="noopener">X</a>
+<a href="mailto:?subject=Big%20investor%20home-buying%20ban%20starts%20Jan.%207&amp;body=https://blog.georgiarentalgroup.com/big-investor-home-buying-ban-georgia/">Email</a>
+<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href);this.textContent='Copied'">Copy link</button>
+</div>
+<p class="meta" style="margin-top:22px"><b>Sources:</b> <a href="https://www.law.cornell.edu/uscode/text/42/19521" target="_blank" rel="noopener">42 U.S. Code 19521 (Cornell Legal Information Institute)</a> · <a href="https://home.treasury.gov/news/press-releases/sb0665" target="_blank" rel="noopener">U.S. Treasury, proposed rules press release (Oct. 22, 2026)</a> · <a href="https://www.federalregister.gov/documents/2026/10/23/2026-21675/21st-century-road-to-housing-act-prohibition-on-large-institutional-investor-purchases-of" target="_blank" rel="noopener">Federal Register, proposed rule (Oct. 23, 2026)</a> · <a href="https://www.nar.realtor/news/washington-report/treasury-proposes-rules-for-limits-on-institutional-investor-home-purchases" target="_blank" rel="noopener">National Association of Realtors, Treasury proposes rules</a> · <a href="https://www.economicliberties.us/our-work/the-new-rent-seekers-how-atlanta-became-ground-zero-for-wall-street-single-family-rentals-and-what-to-do-about-it/" target="_blank" rel="noopener">American Economic Liberties Project, The New Rent Seekers (April 2026)</a> · <a href="https://www.ajc.com/business/2026/05/atlanta-leads-country-in-wall-street-owned-rental-homes-new-report-says/" target="_blank" rel="noopener">Atlanta Journal-Constitution, Atlanta leads country in Wall Street-owned rental homes (May 1, 2026)</a><br>This post is general information, not legal or tax advice. Talk to your attorney or CPA about your own situation.</p>
+<div class="author">
+<img src="https://blog.georgiarentalgroup.com/img/sandra.jpg" alt="Sandra Watkins, Broker/Owner of Georgia Rental Group">
+<div>
+<b>Sandra Watkins, Broker/Owner</b>
+<p>Licensed in Georgia since 1998 and managing rentals for 19 years. Associate Broker with RE/MAX Town &amp; Country and a RamseyTrusted Pro.</p>
+</div>
+</div>
+<a class="back" href="https://blog.georgiarentalgroup.com/">← All posts</a>
+</article></main>
+<footer><div class="in">
+<div><b>Georgia Rental Group</b>Broker-owned property management by Sandra Watkins, Broker/Owner. Serving Cherokee, Cobb, Paulding, Bartow, Gordon, Pickens, Gilmer and North Fulton counties.<br><br>3760 Sixes Road, Suite 108<br>Canton, GA 30114<br><a href="tel:7703243680">770-324-3680</a><a href="mailto:georgiarentalgroup@gmail.com">georgiarentalgroup@gmail.com</a></div>
+<div><b>Owners</b><a href="https://georgiarentalgroup2.managebuilding.com/Resident/public/custom/22">Property management</a><a href="https://calendly.com/sandra-524/rental-property-consult-with-sandra">Book a free call</a><a href="https://georgiarentalgroup2.managebuilding.com/Resident/public/custom/23">Owner guides &amp; FAQ</a></div>
+<div><b>Renters</b><a href="https://u10777.rently.com/propertiesSearch2" target="_blank" rel="noopener">Available rentals</a><a href="https://georgiarentalgroup2.managebuilding.com/Resident/public/custom/21">Qualifications</a><a href="https://georgiarentalgroup2.managebuilding.com/Resident/public/documents">Documents</a></div>
+<div><b>Residents</b><a href="https://georgiarentalgroup2.managebuilding.com/Resident/portal/login">Pay rent</a><a href="https://georgiarentalgroup2.managebuilding.com/Resident/public/contact">Contact us</a></div>
+</div><div class="copy">© 2026 Georgia Rental Group · Equal Housing Opportunity<div style="margin-top:8px"><a href="/terms/" style="color:#cfe0ee">Terms of Use</a> &middot; <a href="/privacy/" style="color:#cfe0ee">Privacy Policy</a> &middot; <a href="/accessibility/" style="color:#cfe0ee">Accessibility</a> &middot; <a href="/fair-housing/" style="color:#cfe0ee">Fair Housing Statement</a></div></div></footer>
+<script src="/holiday.js" defer></script></body></html>
